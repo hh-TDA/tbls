@@ -1,0 +1,9 @@
+services:
+  tbls:
+    image: k1low/tbls
+    container_name: tbls
+    volumes:
+    - ./tbls_data:/dbdoc
+    command: doc mysql://iiii:aaaa@localhost:3306/laravel
+    environment:
+      - TZ=Asia/Tokyo  # 必要に応じてタイムゾーン設定

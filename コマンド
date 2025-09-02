@@ -1,0 +1,5 @@
+ docker run --rm -v {$PWD}:/dbdoc k1low/tbls doc {DBの情報}
+
+
+公式
+ https://github.com/k1LoW/tbls
